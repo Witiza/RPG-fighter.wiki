@@ -1,1 +1,1 @@
-<this is the wot>
+[[home|this is the wot]]
