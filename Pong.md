@@ -1,1 +1,1 @@
-[[Pong|Ping]]
+[[Ping|Ping]]
